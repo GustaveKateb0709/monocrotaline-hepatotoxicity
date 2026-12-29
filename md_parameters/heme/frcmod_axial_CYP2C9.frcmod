@@ -1,0 +1,13 @@
+Extra axial Fe-ligand coordination parameters (auto-verified)
+BOND
+SH-FE      200.000       2.33000
+
+ANGLE
+CT-SH-FE        45.000       114.000
+SH-FE-NP        45.000        90.000
+SH-FE-NO        45.000        90.000
+
+DIHE
+CT-SH-FE-NP    1     1.000     0.000     3.000
+CT-SH-FE-NO    1     1.000     0.000     3.000
+

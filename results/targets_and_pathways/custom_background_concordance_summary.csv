@@ -1,0 +1,17 @@
+dataset,contrast,dose,period,direction,n_query_1to1_symbols,N_universe,n_sig_Enrichr_default_bg,n_sig_custom_background,n_shared_between_methods,frac_Enrichr_sig_also_custom_sig
+rat_liver_single,"Rat liver single, High 6 h",High,6 hr,up,1499,13163,58,181,54,0.931
+rat_liver_single,"Rat liver single, High 6 h",High,6 hr,down,1111,13163,87,15,15,0.1724
+rat_liver_single,"Rat liver single, High 24 h",High,24 hr,up,118,13163,59,79,58,0.9831
+rat_liver_single,"Rat liver single, High 24 h",High,24 hr,down,42,13163,7,0,0,0.0
+rat_liver_repeat,"Rat liver repeat, High 8 day",High,8 day,up,2787,13163,100,527,100,1.0
+rat_liver_repeat,"Rat liver repeat, High 8 day",High,8 day,down,1598,13163,100,68,66,0.66
+rat_liver_repeat,"Rat liver repeat, High 15 day",High,15 day,up,2154,13163,100,332,88,0.88
+rat_liver_repeat,"Rat liver repeat, High 15 day",High,15 day,down,1452,13163,84,42,40,0.4762
+rat_liver_repeat,"Rat liver repeat, Middle 29 day",Middle,29 day,up,1656,13163,100,60,51,0.51
+rat_liver_repeat,"Rat liver repeat, Middle 29 day",Middle,29 day,down,959,13163,59,6,6,0.1017
+rat_kidney_repeat,"Rat kidney repeat, High 15 day",High,15 day,up,208,13163,18,2,2,0.1111
+rat_kidney_repeat,"Rat kidney repeat, High 15 day",High,15 day,down,190,13163,18,7,7,0.3889
+rat_invitro,"Rat hepatocytes in vitro, 90 uM 8 h",High,8 hr,up,246,13163,4,2,2,0.5
+rat_invitro,"Rat hepatocytes in vitro, 90 uM 8 h",High,8 hr,down,402,13163,20,1,1,0.05
+rat_invitro,"Rat hepatocytes in vitro, 90 uM 24 h",High,24 hr,up,122,13163,70,105,63,0.9
+rat_invitro,"Rat hepatocytes in vitro, 90 uM 24 h",High,24 hr,down,195,13163,65,20,20,0.3077

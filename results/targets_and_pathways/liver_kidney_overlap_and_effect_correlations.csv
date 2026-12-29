@@ -1,0 +1,24 @@
+comparison,regimen,period,dose,n_DEG_liver,n_DEG_kidney,shared_DEGs,Jaccard,J_max_possible_given_sizes,overlap_coef_shared_over_min,frac_liver_DEGs_also_kidney,frac_kidney_DEGs_also_liver,expected_overlap_if_independent,hypergeom_overrep_P,logFC_Spearman_all_genes,logFC_Spearman_P,n_common_genes
+Rat liver (single dose) vs Rat kidney (single dose),single,3 hr,Low,0,2,0,0.0,0.0,,,0.0,0.0,1.0,0.0109,0.1862084147423886,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,3 hr,Middle,3,0,0,0.0,0.0,,0.0,,0.0,1.0,0.1728,3.016426239118866e-98,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,3 hr,High,1289,3,2,0.0016,0.0023,0.6667,0.0016,0.6667,0.3,0.0219824922132441,0.2359,6.580484189322555e-184,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,6 hr,Low,0,0,0,0.0,1.0,,,,0.0,1.0,0.0633,1.9195091432789625e-14,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,6 hr,Middle,924,2,1,0.0011,0.0022,0.5,0.0011,0.5,0.1,0.122541596820725,0.0425,2.708722394869264e-07,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,6 hr,High,2814,0,0,0.0,0.0,,0.0,,0.0,1.0,0.2354,5.269510694873111e-183,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,9 hr,Low,4,0,0,0.0,0.0,,0.0,,0.0,1.0,0.1769,5.789289265188755e-103,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,9 hr,Middle,0,0,0,0.0,1.0,,,,0.0,1.0,0.2032,5.983951235151748e-136,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,9 hr,High,1470,0,0,0.0,0.0,,0.0,,0.0,1.0,0.1734,5.934639414019477e-99,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,24 hr,Low,0,1,0,0.0,0.0,,,0.0,0.0,1.0,0.2057,2.775822321184177e-139,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,24 hr,Middle,1,0,0,0.0,0.0,,0.0,,0.0,1.0,0.1726,5.364689642786645e-98,14603
+Rat liver (single dose) vs Rat kidney (single dose),single,24 hr,High,165,0,0,0.0,0.0,,0.0,,0.0,1.0,0.2222,8.526684363468829e-163,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,4 day,Low,1,0,0,0.0,0.0,,0.0,,0.0,1.0,0.2282,7.789912555524597e-172,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,4 day,Middle,5,0,0,0.0,0.0,,0.0,,0.0,1.0,0.0373,6.408048225696083e-06,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,4 day,High,41,1,0,0.0,0.0244,0.0,0.0,0.0,0.0,1.0,0.1964,6.6505308936608835e-127,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,8 day,Low,2,0,0,0.0,0.0,,0.0,,0.0,1.0,0.1741,9.25305899474048e-100,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,8 day,Middle,727,0,0,0.0,0.0,,0.0,,0.0,1.0,0.234,7.742548181260259e-181,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,8 day,High,4656,294,171,0.0358,0.0631,0.5816,0.0367,0.5816,93.7,6.63556292975215e-21,0.1362,2.2421703939004107e-61,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,15 day,Low,95,4,0,0.0,0.0421,0.0,0.0,0.0,0.0,1.0,0.0317,0.0001263194277239,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,15 day,Middle,2346,16,4,0.0017,0.0068,0.25,0.0017,0.25,2.6,0.248305161689932,0.087,6.328623931514767e-26,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,15 day,High,3827,436,190,0.0466,0.1139,0.4358,0.0496,0.4358,114.3,1.2647541339545754e-15,0.188,2.7091526377089197e-116,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,29 day,Low,78,0,0,0.0,0.0,,0.0,,0.0,1.0,0.0955,6.364429122450448e-31,14603
+Rat liver (repeated dose) vs Rat kidney (repeated dose),repeat,29 day,Middle,2773,0,0,0.0,0.0,,0.0,,0.0,1.0,0.1759,8.212956349771393e-102,14603

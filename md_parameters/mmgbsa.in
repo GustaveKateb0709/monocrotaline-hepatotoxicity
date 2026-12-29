@@ -1,0 +1,8 @@
+MMGBSA for monocrotaline complexes
+&general
+   startframe=1, endframe=226, interval=1,
+   verbose=2, keep_files=0, use_sander=1,
+/
+&gb
+   igb=8, saltcon=0.150,
+/

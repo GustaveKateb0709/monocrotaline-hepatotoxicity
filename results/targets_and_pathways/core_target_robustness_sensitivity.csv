@@ -1,0 +1,10 @@
+﻿set,core_n_human,measurable_rat_n,sig_rat_liver_repeat_n,sig_rat_liver_single_n
+main_core,66,55,29,22
+S1_specific3_disease_terms_no_cirrhosis,18,15,9,6
+S2_STP_only_no_ChEMBL,62,52,27,19
+S3_OT_score_ge_0.05,20,19,12,6
+S4_OT_score_ge_0.1,10,10,6,3
+LOTO_without_HVOD,66,55,29,22
+LOTO_without_hepatotoxicity,66,55,29,22
+LOTO_without_DILI,66,55,29,22
+LOTO_without_cirrhosis,18,15,9,6

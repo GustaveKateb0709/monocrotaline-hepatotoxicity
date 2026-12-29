@@ -1,0 +1,8 @@
+target,PDB,ref_ligand_id,ref_ligand_name,ref_Vina_score_kcal_mol,MCT_cation_Vina_score_kcal_mol,MCT_minus_ref_Vina_kcal_mol,redock_RMSD_calc_A,redock_RMSD_reported_A,rmsd_consistent
+CYP3A4,2V0M,KLN,ketoconazole (KLN),-10.447,-5.73,4.717,0.945,0.945,True
+CYP2C9,1R9O,FLP,flurbiprofen (FLP),-8.521,-5.57,2.951,1.845,1.845,True
+ACHE,4EY7,E20,donepezil (E20),-12.203,-6.61,5.593,0.368,0.368,True
+PTGS2,3LN1,CEL,celecoxib (CEL),-12.303,-5.12,7.183,0.828,0.828,True
+MDM2,3LBK,K23,K23 (MDM2 inhibitor),-8.377,-4.35,4.027,0.708,0.708,True
+NLRP3,7ALV,RM5,RM5 (NLRP3 inhibitor),-9.387,-5.96,3.427,0.751,0.751,True
+CHRM3,4U14,0HK,tiotropium (0HK),-9.367,-6.51,2.857,1.393,1.393,True

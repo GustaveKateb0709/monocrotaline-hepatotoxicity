@@ -1,0 +1,16 @@
+﻿regimen,dose_level,period,n_attr_animals,n_DEAD_flag,Cellular infiltration_n_animals,Cellular infiltration_pct,Cellular infiltration_mean_grade_nonzero,"Change, acidophilic_n_animals","Change, acidophilic_pct","Change, acidophilic_mean_grade_nonzero",Necrosis_n_animals,Necrosis_pct,Necrosis_mean_grade_nonzero,Hemorrhage_n_animals,Hemorrhage_pct,Hemorrhage_mean_grade_nonzero,Fibrosis_n_animals,Fibrosis_pct,Fibrosis_mean_grade_nonzero,Hypertrophy_n_animals,Hypertrophy_pct,Hypertrophy_mean_grade_nonzero,"Deposit, hemosiderin_n_animals","Deposit, hemosiderin_pct","Deposit, hemosiderin_mean_grade_nonzero",any_liver_lesion_n,any_liver_lesion_pct
+repeat,Control,4 day,5,0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0
+repeat,Control,8 day,5,0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0
+repeat,Control,15 day,5,0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0
+repeat,Control,29 day,5,0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0
+repeat,Low,4 day,5,0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0
+repeat,Low,8 day,5,0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0
+repeat,Low,15 day,5,0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0
+repeat,Low,29 day,5,0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0
+repeat,Middle,4 day,5,0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0
+repeat,Middle,8 day,5,0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0
+repeat,Middle,15 day,5,0,3,60.0,1.0,2,40.0,1.0,0,0.0,0.0,1,20.0,1.0,1,20.0,1.0,0,0.0,0.0,0,0.0,0.0,3,60.0
+repeat,Middle,29 day,5,0,3,60.0,1.33,2,40.0,1.5,1,20.0,1.0,1,20.0,1.0,2,40.0,1.0,3,60.0,1.67,1,20.0,1.0,3,60.0
+repeat,High,4 day,5,0,1,20.0,1.0,1,20.0,2.0,1,20.0,1.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,1,20.0
+repeat,High,8 day,5,0,4,80.0,1.75,4,80.0,2.0,2,40.0,1.0,4,80.0,1.0,4,80.0,2.0,0,0.0,0.0,0,0.0,0.0,4,80.0
+repeat,High,15 day,5,5,4,80.0,1.25,4,80.0,2.75,4,80.0,2.0,4,80.0,1.0,4,80.0,2.12,4,80.0,1.17,4,80.0,1.0,4,80.0

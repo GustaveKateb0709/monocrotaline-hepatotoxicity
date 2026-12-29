@@ -1,0 +1,37 @@
+dataset,label,target_genes_input,measurable_n,sig_union_n,sig_union_pct,bg_sig_n,bg_tot,bg_sig_pct,OR_union,P_union,P_union_twosided,primary_contrast,primary_sig_n,primary_sig_pct,bg_primary_sig_pct,OR_primary,P_primary,P_primary_twosided,analysis_variant
+rat_liver_single,"Rat liver, single dose",66,53,22,41.5,4541,14604,31.09,1.575,0.0702190826687354,0.1038064519766628,High 6 hr,12,22.6,19.27,1.227,0.3166259766354096,0.4893093880214139,main_core_strict_1to1_MaxMean
+rat_liver_repeat,"Rat liver, repeated dose",66,53,28,52.8,6937,14604,47.5,1.239,0.2606519613199149,0.4916323904309845,High 8 day,23,43.4,31.88,1.641,0.0515317539157874,0.0771373128331584,main_core_strict_1to1_MaxMean
+rat_kidney_single,"Rat kidney, single dose",66,53,1,1.9,8,14604,0.05,39.956,0.0286738127983473,0.0286738127983473,High 6 hr,0,0.0,0.0,,1.0,1.0,main_core_strict_1to1_MaxMean
+rat_kidney_repeat,"Rat kidney, repeated dose",66,53,2,3.8,642,14604,4.4,0.852,0.6832886473585082,1.0,High 15 day,1,1.9,2.99,0.624,0.7999759490947038,1.0,main_core_strict_1to1_MaxMean
+rat_invitro,Rat primary hepatocytes (in vitro),66,53,4,7.5,938,14604,6.42,1.19,0.4455922349582515,0.7750778769757896,High 8 hr,4,7.5,4.61,1.694,0.227095394598417,0.3087668417413608,main_core_strict_1to1_MaxMean
+human_invitro,Human primary hepatocytes (in vitro),66,62,0,0.0,0,20848,0.0,,1.0,1.0,High 8 hr,0,0.0,0.0,,1.0,1.0,main_core_strict_1to1_MaxMean
+rat_liver_single,"Rat liver, single dose",66,56,22,39.3,4541,14604,31.09,1.436,0.1196854080593375,0.1940526927746128,High 6 hr,12,21.4,19.27,1.143,0.3923490146011771,0.7336868053085179,main_core_incl_non1to1_MaxMean
+rat_liver_repeat,"Rat liver, repeated dose",66,56,30,53.6,6937,14604,47.5,1.276,0.2183349240250768,0.4215659292298292,High 8 day,25,44.6,31.88,1.727,0.030450263543365,0.0445601412404619,main_core_incl_non1to1_MaxMean
+rat_kidney_single,"Rat kidney, single dose",66,56,1,1.8,8,14604,0.05,37.769,0.0302751195622737,0.0302751195622737,High 6 hr,0,0.0,0.0,,1.0,1.0,main_core_incl_non1to1_MaxMean
+rat_kidney_repeat,"Rat kidney, repeated dose",66,56,2,3.6,642,14604,4.4,0.805,0.712230909343172,1.0,High 15 day,1,1.8,2.99,0.59,0.8174240464219021,1.0,main_core_incl_non1to1_MaxMean
+rat_invitro,Rat primary hepatocytes (in vitro),66,56,6,10.7,938,14604,6.42,1.753,0.1485203724088172,0.1726386079869751,High 8 hr,4,7.1,4.61,1.596,0.2573819169061662,0.3282365144633542,main_core_incl_non1to1_MaxMean
+human_invitro,Human primary hepatocytes (in vitro),66,62,0,0.0,0,20848,0.0,,1.0,1.0,High 8 hr,0,0.0,0.0,,1.0,1.0,main_core_incl_non1to1_MaxMean
+rat_liver_single,"Rat liver, single dose",66,56,21,37.5,4657,14604,31.89,1.283,0.2217936668322184,0.3894355330426015,High 6 hr,13,23.2,20.78,1.153,0.3769403299963433,0.6224807405358916,main_core_incl_non1to1_MaxIQR
+rat_liver_repeat,"Rat liver, repeated dose",66,56,31,55.4,6873,14604,47.06,1.397,0.1331530571891468,0.2290196058999962,High 8 day,25,44.6,31.94,1.723,0.0310818454217194,0.0448911284465755,main_core_incl_non1to1_MaxIQR
+rat_kidney_single,"Rat kidney, single dose",66,56,1,1.8,8,14604,0.05,37.769,0.0302751195622737,0.0302751195622737,High 6 hr,0,0.0,0.0,,1.0,1.0,main_core_incl_non1to1_MaxIQR
+rat_kidney_repeat,"Rat kidney, repeated dose",66,56,3,5.4,539,14604,3.69,1.48,0.3417338232728353,0.4629731508513649,High 15 day,3,5.4,2.42,2.296,0.1531994406029902,0.1531994406029902,main_core_incl_non1to1_MaxIQR
+rat_invitro,Rat primary hepatocytes (in vitro),66,56,6,10.7,804,14604,5.51,2.068,0.0863049719885763,0.1280045396315617,High 8 hr,4,7.1,3.28,2.279,0.1110807537585707,0.1110807537585707,main_core_incl_non1to1_MaxIQR
+human_invitro,Human primary hepatocytes (in vitro),66,62,0,0.0,0,20848,0.0,,1.0,1.0,High 8 hr,0,0.0,0.0,,1.0,1.0,main_core_incl_non1to1_MaxIQR
+rat_liver_single,"Rat liver, single dose",66,56,20,35.7,4544,14604,31.11,1.231,0.2704662368075827,0.4708613493688254,High 6 hr,11,19.6,20.1,0.971,0.5875879403528332,1.0,main_core_incl_non1to1_Avereps
+rat_liver_repeat,"Rat liver, repeated dose",66,56,31,55.4,6801,14604,46.57,1.425,0.1177878284037505,0.2268549720757612,High 8 day,27,48.2,31.42,2.039,0.006254465908806,0.0089963741345288,main_core_incl_non1to1_Avereps
+rat_kidney_single,"Rat kidney, single dose",66,56,1,1.8,7,14604,0.05,44.067,0.0265405350560834,0.0265405350560834,High 6 hr,0,0.0,0.0,,1.0,1.0,main_core_incl_non1to1_Avereps
+rat_kidney_repeat,"Rat kidney, repeated dose",66,56,3,5.4,623,14604,4.27,1.272,0.4297817518880243,0.5164126907950047,High 15 day,3,5.4,2.87,1.923,0.2166422505267937,0.2166422505267937,main_core_incl_non1to1_Avereps
+rat_invitro,Rat primary hepatocytes (in vitro),66,56,6,10.7,1124,14604,7.7,1.442,0.2599655748424787,0.4441111593509432,High 8 hr,4,7.1,3.4,2.198,0.1219696114025234,0.1219696114025234,main_core_incl_non1to1_Avereps
+human_invitro,Human primary hepatocytes (in vitro),66,62,0,0.0,0,20848,0.0,,1.0,1.0,High 8 hr,0,0.0,0.0,,1.0,1.0,main_core_incl_non1to1_Avereps
+rat_liver_single,"Rat liver, single dose",66,53,21,39.6,4657,14604,31.89,1.404,0.1442966610909189,0.2386152655448747,High 6 hr,13,24.5,20.78,1.24,0.2987911323592438,0.4981899141561676,main_core_strict_1to1_MaxIQR
+rat_liver_repeat,"Rat liver, repeated dose",66,53,29,54.7,6873,14604,47.06,1.361,0.1633813394017871,0.2732455243416673,High 8 day,23,43.4,31.94,1.637,0.0524707687221616,0.077587915402478,main_core_strict_1to1_MaxIQR
+rat_kidney_single,"Rat kidney, single dose",66,53,1,1.9,8,14604,0.05,39.956,0.0286738127983473,0.0286738127983473,High 6 hr,0,0.0,0.0,,1.0,1.0,main_core_strict_1to1_MaxIQR
+rat_kidney_repeat,"Rat kidney, repeated dose",66,53,3,5.7,539,14604,3.69,1.569,0.3111464073538462,0.4469230607106774,High 15 day,3,5.7,2.42,2.434,0.1362141192335798,0.1362141192335798,main_core_strict_1to1_MaxIQR
+rat_invitro,Rat primary hepatocytes (in vitro),66,53,3,5.7,804,14604,5.51,1.03,0.5645112561225037,0.7672435687504057,High 8 hr,3,5.7,3.28,1.774,0.2515937863281136,0.2515937863281136,main_core_strict_1to1_MaxIQR
+human_invitro,Human primary hepatocytes (in vitro),66,62,0,0.0,0,20848,0.0,,1.0,1.0,High 8 hr,0,0.0,0.0,,1.0,1.0,main_core_strict_1to1_MaxIQR
+rat_liver_single,"Rat liver, single dose",66,53,20,37.7,4544,14604,31.11,1.343,0.1845242968580715,0.3004415330443217,High 6 hr,11,20.8,20.1,1.041,0.5074994069332941,0.8644412225275969,main_core_strict_1to1_Avereps
+rat_liver_repeat,"Rat liver, repeated dose",66,53,29,54.7,6801,14604,46.57,1.388,0.1461350999526458,0.2701265862575464,High 8 day,25,47.2,31.42,1.954,0.0116702836714864,0.0171491549028254,main_core_strict_1to1_Avereps
+rat_kidney_single,"Rat kidney, single dose",66,53,1,1.9,7,14604,0.05,46.619,0.0251341890413556,0.0251341890413556,High 6 hr,0,0.0,0.0,,1.0,1.0,main_core_strict_1to1_Avereps
+rat_kidney_repeat,"Rat kidney, repeated dose",66,53,3,5.7,623,14604,4.27,1.348,0.3951839686306536,0.4939685752376682,High 15 day,3,5.7,2.87,2.039,0.1943095789679163,0.1943095789679163,main_core_strict_1to1_Avereps
+rat_invitro,Rat primary hepatocytes (in vitro),66,53,3,5.7,1124,14604,7.7,0.719,0.7854156055062415,0.7966494178417193,High 8 hr,3,5.7,3.4,1.711,0.2683147478219901,0.4279827820096364,main_core_strict_1to1_Avereps
+human_invitro,Human primary hepatocytes (in vitro),66,62,0,0.0,0,20848,0.0,,1.0,1.0,High 8 hr,0,0.0,0.0,,1.0,1.0,main_core_strict_1to1_Avereps

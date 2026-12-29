@@ -1,0 +1,17 @@
+contrast,direction,sig_1to1_top50lists,sig_direct_top50lists,shared_terms
+"Rat hepatocytes in vitro, 90 uM 24 h",down,65,50,49
+"Rat hepatocytes in vitro, 90 uM 24 h",up,70,69,67
+"Rat hepatocytes in vitro, 90 uM 8 h",down,20,11,11
+"Rat hepatocytes in vitro, 90 uM 8 h",up,4,3,2
+"Rat kidney repeat, High 15 day",down,18,9,9
+"Rat kidney repeat, High 15 day",up,18,18,17
+"Rat liver repeat, High 15 day",down,84,56,53
+"Rat liver repeat, High 15 day",up,100,100,96
+"Rat liver repeat, High 8 day",down,100,94,85
+"Rat liver repeat, High 8 day",up,100,100,96
+"Rat liver repeat, Middle 29 day",down,59,21,21
+"Rat liver repeat, Middle 29 day",up,100,100,91
+"Rat liver single, High 24 h",down,7,7,7
+"Rat liver single, High 24 h",up,59,61,56
+"Rat liver single, High 6 h",down,87,63,63
+"Rat liver single, High 6 h",up,58,57,54

@@ -1,0 +1,32 @@
+integrator               = md
+dt                       = 0.004
+nsteps                   = 25000
+continuation             = no
+gen-vel                  = yes
+gen-temp                 = 300
+gen-seed                 = 42
+constraints              = all-bonds
+constraint-algorithm     = LINCS
+lincs-order              = 4
+lincs-iter               = 1
+tcoupl                   = V-rescale
+tc-grps                  = SOLUTE SOLVENT
+tau-t                    = 0.1 0.1
+ref-t                    = 300 300
+pcoupl                   = no
+refcoord-scaling         = com
+define                   = -DPOSRES
+nstxout-compressed       = 2500
+nstenergy                = 500
+nstlog                   = 500
+nstlist                  = 10
+
+cutoff-scheme            = Verlet
+coulombtype              = PME
+pme-order                = 4
+fourierspacing           = 0.16
+rcoulomb                 = 1.0
+rvdw                     = 1.0
+verlet-buffer-tolerance  = 0.005
+pbc                      = xyz
+

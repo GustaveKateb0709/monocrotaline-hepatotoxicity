@@ -1,0 +1,17 @@
+﻿contrast,direction,n_sig_entrez,n_with_1to1_human_symbol,conversion_rate,distinct_direct_uppercase_symbols
+"Rat liver single, High 6 h",up,1589,1499,0.9434,1589
+"Rat liver single, High 6 h",down,1225,1111,0.9069,1225
+"Rat liver single, High 24 h",up,123,118,0.9593,123
+"Rat liver single, High 24 h",down,42,42,1.0,42
+"Rat liver repeat, High 8 day",up,2877,2787,0.9687,2877
+"Rat liver repeat, High 8 day",down,1779,1598,0.8983,1779
+"Rat liver repeat, High 15 day",up,2231,2154,0.9655,2231
+"Rat liver repeat, High 15 day",down,1596,1452,0.9098,1596
+"Rat liver repeat, Middle 29 day",up,1725,1656,0.96,1725
+"Rat liver repeat, Middle 29 day",down,1048,959,0.9151,1048
+"Rat kidney repeat, High 15 day",up,221,208,0.9412,221
+"Rat kidney repeat, High 15 day",down,215,190,0.8837,215
+"Rat hepatocytes in vitro, 90 uM 8 h",up,258,246,0.9535,258
+"Rat hepatocytes in vitro, 90 uM 8 h",down,415,402,0.9687,415
+"Rat hepatocytes in vitro, 90 uM 24 h",up,137,122,0.8905,137
+"Rat hepatocytes in vitro, 90 uM 24 h",down,218,195,0.8945,218

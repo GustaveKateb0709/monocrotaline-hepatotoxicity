@@ -1,0 +1,111 @@
+| Run on Sun Dec 27 16:43:41 2026
+|
+|Input file:
+|--------------------------------------------------------------
+|MMGBSA for monocrotaline complexes
+|&general
+|   startframe=1, endframe=226, interval=1,
+|   verbose=2, keep_files=0, use_sander=1,
+|/
+|&gb
+|   igb=8, saltcon=0.150,
+|/
+|--------------------------------------------------------------
+|MMPBSA.py Version=14.0
+|Complex topology file:           complex_dry.prmtop
+|Receptor topology file:          receptor_dry.prmtop
+|Ligand topology file:            ligand_dry.prmtop
+|Initial mdcrd(s):                dry.nc
+|
+|Receptor mask:                  ":1-85"
+|Ligand mask:                    ":86"
+|Ligand residue name is "LIG"
+|
+|Calculations performed using 226.0 complex frames.
+|
+|Generalized Born ESURF calculated using 'LCPO' surface areas
+|
+|All units are reported in kcal/mole.
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+
+GENERALIZED BORN:
+
+Complex:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                         9.8388                0.3612              0.0240
+ANGLE                      756.7376               19.8579              1.3209
+DIHED                     1124.2998               12.2535              0.8151
+VDWAALS                   -663.5378               15.6395              1.0403
+EEL                      -5890.4127               76.6670              5.0998
+1-4 VDW                    393.5645                7.4617              0.4963
+1-4 EEL                   3570.8890               23.9463              1.5929
+EGB                      -1445.6384               66.2131              4.4044
+ESURF                       40.6606                1.8551              0.1234
+
+G gas                     -698.6208               72.6544              4.8329
+G solv                   -1404.9777               65.7410              4.3730
+
+TOTAL                    -2103.5986               26.5817              1.7682
+
+
+Receptor:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                         9.5699                0.3575              0.0238
+ANGLE                      719.2613               19.1243              1.2721
+DIHED                     1084.9342               11.8424              0.7877
+VDWAALS                   -653.7669               13.6489              0.9079
+EEL                      -5911.7087               74.2031              4.9359
+1-4 VDW                    380.7133                7.3960              0.4920
+1-4 EEL                   3498.1711               23.4383              1.5591
+EGB                      -1338.4729               59.2055              3.9383
+ESURF                       38.9386                1.5515              0.1032
+
+G gas                     -872.8258               68.7271              4.5717
+G solv                   -1299.5343               58.4006              3.8848
+
+TOTAL                    -2172.3601               25.8200              1.7175
+
+
+Ligand:
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                         0.2689                0.0521              0.0035
+ANGLE                       37.4763                5.1983              0.3458
+DIHED                       39.3656                2.2371              0.1488
+VDWAALS                      0.5730                2.1551              0.1434
+EEL                        -28.0253                5.9553              0.3961
+1-4 VDW                     12.8512                1.8743              0.1247
+1-4 EEL                     72.7179                4.5366              0.3018
+EGB                        -61.8875                1.4110              0.0939
+ESURF                        3.0337                0.0192              0.0013
+
+G gas                      135.2277                4.6322              0.3081
+G solv                     -58.8537                1.4177              0.0943
+
+TOTAL                       76.3740                4.2590              0.2833
+
+
+Differences (Complex - Receptor - Ligand):
+Energy Component            Average              Std. Dev.   Std. Err. of Mean
+-------------------------------------------------------------------------------
+BOND                         0.0000                0.0000              0.0000
+ANGLE                       -0.0000                0.0000              0.0000
+DIHED                       -0.0000                0.0001              0.0000
+VDWAALS                    -10.3439               10.4311              0.6939
+EEL                         49.3213               28.5399              1.8984
+1-4 VDW                     -0.0000                0.0001              0.0000
+1-4 EEL                      0.0000                0.0000              0.0000
+EGB                        -45.2780               25.7615              1.7136
+ESURF                       -1.3117                1.3516              0.0899
+
+DELTA G gas                 38.9773               24.8889              1.6556
+DELTA G solv               -46.5898               26.3258              1.7512
+
+DELTA TOTAL                 -7.6124                7.8998              0.5255
+
+
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------

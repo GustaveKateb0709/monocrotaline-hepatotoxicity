@@ -1,0 +1,13 @@
+﻿organ,exp_id,dose_level,period,n_animals_in_path_table,n_dead_in_table,n_distinct_finding_types,top_findings
+Kidney,0280,Low,29 day,5,0,1,Anisonucleosis(5)
+Kidney,0280,Middle,8 day,1,0,1,Anisonucleosis(1)
+Liver,0280,Middle,15 day,3,0,4,"Cellular infiltration(3); Change, acidophilic(2); Fibrosis(2); Hemorrhage(1)"
+Kidney,0280,Middle,15 day,5,0,2,Anisonucleosis(5); Proliferation(1)
+Liver,0280,Middle,29 day,3,0,7,"Cellular infiltration(3); Fibrosis(3); Hypertrophy(3); Change, acidophilic(2); Deposit, hemosiderin(1); Hemorrhage(1)"
+Kidney,0280,Middle,29 day,5,0,2,Anisonucleosis(8); Proliferation(4)
+Liver,0280,High,4 day,1,0,3,"Cellular infiltration(1); Change, acidophilic(1); Necrosis(1)"
+Kidney,0280,High,4 day,1,0,1,Anisonucleosis(1)
+Liver,0280,High,8 day,4,0,5,"Fibrosis(8); Cellular infiltration(4); Change, acidophilic(4); Hemorrhage(4); Necrosis(2)"
+Kidney,0280,High,8 day,5,0,1,Anisonucleosis(9)
+Liver,0280,High,15 day,5,5,7,"Fibrosis(8); Necrosis(7); Hypertrophy(6); Cellular infiltration(4); Change, acidophilic(4); Deposit, hemosiderin(4)"
+Kidney,0280,High,15 day,5,5,4,"Anisonucleosis(4); Proliferation(4); Vacuolization (Vacuolation), cytoplasmic(4); Necrosis(2)"

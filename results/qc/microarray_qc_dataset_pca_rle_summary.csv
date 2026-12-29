@@ -1,0 +1,7 @@
+dataset,label,n_arrays,PC1_var_explained_pct,PC2_var_explained_pct,probe_RLE_median_range,probe_RLE_IQR_min_max,median_probe_RLE_IQR,min_within_group_Pearson_r,median_within_group_Pearson_r,n_arrays_flagged_as_outliers
+rat_liver_single,Rat liver single,48,24.23,15.24,-0.0494 to 0.0334,0.130 to 0.397,0.185,0.9882,0.9943,0
+rat_liver_repeat,Rat liver repeat,45,39.62,12.52,-0.0321 to 0.0211,0.129 to 0.291,0.164,0.9869,0.994,0
+rat_kidney_single,Rat kidney single,48,13.19,9.93,-0.0144 to 0.0105,0.150 to 0.250,0.183,0.9921,0.9942,0
+rat_kidney_repeat,Rat kidney repeat,45,29.18,11.2,-0.0155 to 0.0175,0.150 to 0.349,0.201,0.987,0.9949,0
+rat_invitro,Rat hepatocytes in vitro,24,66.34,12.14,-0.0246 to 0.0148,0.130 to 0.266,0.195,0.9966,0.998,0
+human_invitro,Human hepatocytes in vitro,12,65.89,9.73,-0.0076 to 0.0101,0.144 to 0.193,0.159,0.9958,0.9975,0
